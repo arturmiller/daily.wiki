@@ -1,0 +1,1 @@
+[Search](https://github.com/arturmiller/cmd/search?q=Help&type=Wikis)

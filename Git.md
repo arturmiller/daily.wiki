@@ -1,5 +1,3 @@
-# Git
-
 Squash into last commit.
 ```bash
 git commit --amend

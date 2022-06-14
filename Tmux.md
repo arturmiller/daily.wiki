@@ -13,3 +13,9 @@ Switching between panes.
 ctrl+b -> o # other
 ctrl+b -> <arrow-key>
 ```
+
+Scroll mode.
+```bash
+ctrl+b -> [
+# Deactivate with q
+```

@@ -5,7 +5,7 @@ ctrl+b -> %
 
 Split horizontal.
 ```bash
-ctrl+b -> %
+ctrl+b -> "
 ```
 
 Switching between panes.
